@@ -442,6 +442,42 @@ a:focus-visible {
   margin-top: 1rem;
 }
 
+/* ---------- Citations (acknowledged contributions) ---------- */
+.citations {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+.citations li {
+  display: grid;
+  gap: 0.15rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--umbrella);
+}
+
+.citations a {
+  font-weight: 600;
+  text-decoration-color: var(--umbrella);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.citations a:hover {
+  text-decoration-color: var(--ink);
+}
+
+.cite-meta {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.cite-role {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
 /* ---------- The Playbook ---------- */
 .playbook-book {
   position: relative;
