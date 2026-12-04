@@ -2,27 +2,27 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Kenny Cepeda Ramos | Computation, Cognitive Science & Public-Interest Technology</title>
+  <title>Kenny Cepeda Ramos | Product, Research &amp; Policy</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Kenny Cepeda Ramos is a Stanford Biomedical Computation student from the Bronx working across cognitive science research, AI and data systems, health, and governance." />
-  <meta name="theme-color" content="#8c1515" />
+  <meta name="description" content="Kenny Cepeda Ramos is a Stanford Biomedical Computation student from the Bronx looking for product management roles, with experience at Amazon AGI, in cognitive science research, and in human-centered design." />
+  <meta name="theme-color" content="#1d1a16" />
   <link rel="canonical" href="https://kennycep.github.io/" />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Kenny Cepeda Ramos | Computation, Cognitive Science & Public-Interest Technology" />
-  <meta property="og:description" content="Stanford Biomedical Computation student from the Bronx working across cognitive science research, AI and data systems, health, and governance." />
+  <meta property="og:title" content="Kenny Cepeda Ramos | Product, Research &amp; Policy" />
+  <meta property="og:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles. Amazon AGI, cognitive science research, and human-centered design." />
   <meta property="og:image" content="https://kennycep.github.io/assets/img/hero-poster.jpg" />
   <meta property="og:url" content="https://kennycep.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kenny Cepeda Ramos" />
-  <meta name="twitter:description" content="Stanford Biomedical Computation student from the Bronx working across cognitive science research, AI and data systems, health, and governance." />
+  <meta name="twitter:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles. Amazon AGI, cognitive science research, and human-centered design." />
   <meta name="twitter:image" content="https://kennycep.github.io/assets/img/hero-poster.jpg" />
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -32,13 +32,18 @@
   <header class="site-header" id="site-header">
     <div class="container nav-container">
       <a class="logo" href="#top" aria-label="Kenny Cepeda Ramos, back to top">
-        <span class="logo-mark" aria-hidden="true">KCR</span>
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 4C8.8 4 3 9.4 3 16c1.4-1.6 3.4-2.4 5.4-2.4s3.9.8 5.3 2.4c.6-.7 1.4-1.2 2.3-1.2s1.7.5 2.3 1.2c1.4-1.6 3.3-2.4 5.3-2.4s4 .8 5.4 2.4C29 9.4 23.2 4 16 4z" fill="#e8b230" />
+          <path d="M16 15v10a2.5 2.5 0 0 1-5 0M16 2v2.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
         <span class="logo-text">Kenny Cepeda Ramos</span>
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="#projects">Work</a>
+        <a href="#playbook">Playbook</a>
+        <a href="#software">Software</a>
         <a href="#research">Research</a>
         <a href="#policy">Policy</a>
-        <a href="#software">Software</a>
         <a href="#coursework">Coursework</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -69,7 +74,7 @@
       <!-- Hotspots live in a box that mirrors the video's object-cover
            geometry, so each zone tracks the on-screen books, record,
            and skylines at any viewport size. Desktop only. -->
-      <div class="hero-hotspots" aria-hidden="false">
+      <div class="hero-hotspots">
         <a class="hotspot" href="#policy" style="left: 4%; top: 16%; width: 22%; height: 58%;">
           <span class="hotspot-pill liquid-glass">Policy &amp; Public Interest</span>
           <span class="sr-only">New York skyline: go to Policy and Public Interest</span>
@@ -89,17 +94,17 @@
       </div>
 
       <div class="container hero-content">
-        <p class="hero-badge liquid-glass">Bronx &rarr; Stanford</p>
-        <h1>Computation for cognition, health, and public impact.</h1>
+        <p class="hero-badge">Bronx &rarr; Stanford</p>
+        <h1>I figure out what people need, then build it.</h1>
         <p class="hero-subtext">
-          I&rsquo;m Kenny Cepeda Ramos, a Stanford Biomedical Computation student. I move between research,
-          engineering, and policy: studying how people learn, building data systems, and working on how
-          technology should be governed.
+          I&rsquo;m Kenny Cepeda Ramos, a Biomedical Computation student at Stanford looking for product
+          management roles. I&rsquo;ve built infrastructure at Amazon AGI, designed and tested an app with real
+          users in CS 147, and spent three years in a psychology lab studying how kids learn.
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn primary-btn">View my work</a>
-          <a href="#about" class="btn glass-btn liquid-glass">About me</a>
-          <a href="#contact" class="btn glass-btn liquid-glass">Get in touch</a>
+          <a href="#about" class="btn ghost-btn">About me</a>
+          <a href="#contact" class="btn ghost-btn">Get in touch</a>
         </div>
       </div>
 
@@ -120,34 +125,37 @@
 
     <!-- Mobile quick links: hotspot equivalents, hidden on desktop -->
     <nav class="quick-links" aria-label="Section shortcuts">
+      <a href="#projects">Work</a>
+      <a href="#playbook">Playbook</a>
       <a href="#research">Research</a>
       <a href="#policy">Policy</a>
       <a href="#software">Software</a>
-      <a href="#coursework">Foundation</a>
+      <a href="#coursework">Coursework</a>
     </nav>
 
-    <!-- About snapshot -->
+    <!-- About -->
     <section id="about" class="section">
       <div class="container section-inner two-column">
         <div>
-          <h2>About</h2>
+          <h2>The story so far</h2>
           <p>
-            I study Biomedical Computation at Stanford, where my work moves between cognitive science research,
-            software systems, and questions about how technology shapes public life.
+            Kids, in the fall of 2022 I showed up at Stanford planning to be a doctor. I grew up in a Dominican
+            family in the Bronx, and pre-med felt like the obvious path. It didn&rsquo;t last. I kept ending up
+            happiest when I was building something or trying to understand why people do what they do, so I
+            switched to Biomedical Computation.
           </p>
           <p>
-            I grew up in a Dominican family in the Bronx and came to Stanford on a pre-med track. I ended up
-            happiest when I was building or investigating something, and the questions that stayed with me were
-            rarely just technical. Who is this system for? Who checks it? What happens when it fails someone?
-            Those questions run through everything here, from developmental cognition research to AI
-            infrastructure to campus political programming.
+            Since then I&rsquo;ve worked on the same two questions from a few angles: what do people actually
+            need, and what happens when a system gets it wrong? At Amazon I built infrastructure that other
+            engineers depended on. In a Stanford psychology lab I&rsquo;ve spent three years making sure our data
+            says what we think it says. In CS 147 my team interviewed people, prototyped, tested, and built an
+            app that won 1st Best Location and 3rd Best Overall at the class showcase.
           </p>
           <p>
-            That is why I am as interested in policy and legal work as I am in engineering. I want to work on the
-            rules and institutions around technology, in health, education, AI, and the public interest, and the
-            technical background is what lets me do that credibly. The short version: I use research and
-            computational tools to understand people, systems, and decisions, and I care about who those
-            decisions land on.
+            That&rsquo;s why I&rsquo;m pursuing product management. It&rsquo;s the job where user research,
+            engineering trade-offs, and the question of who something is for all land on the same desk. I also
+            care about the policy side of tech, especially AI governance and health, and I&rsquo;d bring that
+            with me.
           </p>
         </div>
         <div class="about-highlights">
@@ -162,11 +170,12 @@
           <ul>
             <li><span class="label">From:</span> The Bronx, NYC</li>
             <li><span class="label">School:</span> Stanford University, B.S. Biomedical Computation</li>
-            <li><span class="label">Research:</span> Scaffolding of Cognition Lab (developmental cognition, gaze data)</li>
+            <li><span class="label">Product:</span> Hidden Gems, CS 147 (1st Best Location, 3rd Best Overall)</li>
             <li><span class="label">Industry:</span> Software Engineering Intern, Amazon AGI (2 summers)</li>
+            <li><span class="label">Research:</span> Scaffolding of Cognition Lab (developmental cognition, gaze data)</li>
             <li><span class="label">Leadership:</span> Resident Assistant &middot; Stanford Political Union Operations Committee &middot; CSA Vice President</li>
-            <li><span class="label">Focus:</span> AI governance &amp; policy, health &amp; cognition, public-interest technology</li>
-            <li><span class="label">Status:</span> Open to research, policy &amp; tech roles &middot; open to relocation</li>
+            <li><span class="label">Focus:</span> Product, AI governance &amp; policy, health &amp; cognition</li>
+            <li><span class="label">Status:</span> Open to product management, research &amp; policy roles &middot; open to relocation</li>
           </ul>
         </div>
       </div>
@@ -177,11 +186,34 @@
       <div class="container section-inner">
         <h2>Featured Work</h2>
         <p class="section-intro">
-          Work from research, internships, and classes, plus two full-stack apps I keep iterating on outside of
-          coursework. Each one leans toward research, policy, or tech; most sit somewhere in between.
+          Projects from classes, research, and my own time. Hidden Gems is first because it&rsquo;s the closest
+          thing here to the full product cycle.
         </p>
 
         <div class="cards">
+          <article class="card card-featured">
+            <p class="card-domain">Product &middot; Design &middot; CS 147</p>
+            <header class="card-header">
+              <h3>Hidden Gems</h3>
+              <p class="card-subtitle">React Native (Expo) &middot; TypeScript &middot; Supabase &middot; Team of four &middot; Autumn 2026</p>
+            </header>
+            <p class="card-summary">
+              A map app for finding and sharing small local places, like a hole-in-the-wall bakery or a good sunset
+              bench. The goal was to get people off their phones and actually go.
+            </p>
+            <ul class="card-list">
+              <li>Started with needfinding interviews about how people discover new places, then turned what we heard into POVs and How Might We questions.</li>
+              <li>Tested paper prototypes with users, built a medium-fi Figma prototype, and ran a heuristic evaluation before the high-fi build.</li>
+              <li>I worked as a developer and designer, building the app in React Native with Supabase and location services.</li>
+              <li>Won 1st Best Location, 3rd Best Overall, and 3rd Best Humor at the class showcase.</li>
+            </ul>
+            <p class="card-link">
+              <a href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Project site &rarr;</a>
+              <a href="https://youtu.be/UYhWFoYPnow" target="_blank" rel="noopener noreferrer">Concept video &rarr;</a>
+              <a href="https://www.figma.com/proto/2FdmU6Pu5jgcHwr5zHTIui/CS147--A6?node-id=134-3510&amp;p=f&amp;t=11H2auGHnsSVhIyR-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=13%3A11&amp;starting-point-node-id=134%3A3911" target="_blank" rel="noopener noreferrer">Figma prototype &rarr;</a>
+            </p>
+          </article>
+
           <article class="card">
             <p class="card-domain">Research &middot; Tech</p>
             <header class="card-header">
@@ -189,9 +221,9 @@
               <p class="card-subtitle">Python &middot; Eye-tracking &middot; Data validation</p>
             </header>
             <ul class="card-list">
-              <li>A research analysis workflow for processing gaze and behavioral data from developmental cognition experiments.</li>
-              <li>Diagnosed and fixed FPS and movie-length mismatches that were silently corrupting gaze-to-stimulus alignment, and adapted scripts across experiment versions.</li>
-              <li>Built validation checks comparing automated (OWLET) output against human-coded 2&times;2 Left/Right categorizations, so the lab can trust what the numbers say.</li>
+              <li>An analysis workflow for gaze and behavioral data from developmental cognition experiments.</li>
+              <li>Found and fixed FPS and movie-length mismatches that were quietly breaking gaze-to-stimulus alignment, and adapted scripts across experiment versions.</li>
+              <li>Built checks comparing automated (OWLET) output against human-coded 2&times;2 Left/Right categorizations, so the lab can trust what the numbers say.</li>
             </ul>
           </article>
 
@@ -202,9 +234,9 @@
               <p class="card-subtitle">SQL &middot; BigQuery &middot; Public data &middot; Course project</p>
             </header>
             <ul class="card-list">
-              <li>An exploration of how legal and regulatory risk can be structured and scored from public data, not a deployed legal product.</li>
-              <li>Queried millions of rows of litigation and financial data across firms and years, aggregating early and indexing joins to keep queries fast.</li>
-              <li>Built and visualized a simple risk signal linking litigation history to firm fundamentals, the kind of accountability-oriented data work that pulls me toward public-interest tech.</li>
+              <li>An exploration of how legal and regulatory risk could be scored from public data. A class project, not a legal product.</li>
+              <li>Queried millions of rows of litigation and financial data across firms and years, aggregating early to keep joins fast.</li>
+              <li>Built and visualized a simple risk signal linking litigation history to firm fundamentals. This is the project that got me interested in public-interest tech.</li>
             </ul>
           </article>
 
@@ -215,9 +247,9 @@
               <p class="card-subtitle">Python &middot; Scripting &middot; Automation</p>
             </header>
             <ul class="card-list">
-              <li>Scripts that manage task assignments and rotations for a self-governing co-op house of 50+ residents.</li>
-              <li>Iterated on real housemate feedback instead of shipping a one-off script and walking away.</li>
-              <li>A small, honest example of building tools for people who are not engineers.</li>
+              <li>Scripts that manage chores and rotations for a self-governing co-op of 50+ residents.</li>
+              <li>Changed them based on what housemates found annoying, instead of shipping once and walking away.</li>
+              <li>Small, but people used them, which was the point.</li>
             </ul>
           </article>
         </div>
@@ -231,9 +263,9 @@
               <p class="card-subtitle">Next.js &middot; TypeScript &middot; Supabase &middot; Full-stack</p>
             </header>
             <ul class="card-list">
-              <li>Research operations infrastructure: a private lab notebook for logging work sessions, hours, goals, tasks, and blockers, built for lab accountability.</li>
-              <li>Turns a week of entries into a clean Slack update or meeting agenda for a PI, so the reporting work stops eating research time.</li>
-              <li>Full Postgres schema in Supabase with Row Level Security and magic-link auth, so one account syncs privately between phone and laptop.</li>
+              <li>A private lab notebook for logging work sessions, hours, goals, tasks, and blockers. I built it because I needed it for my own lab work.</li>
+              <li>Turns a week of entries into a Slack update or meeting agenda for a PI, so reporting doesn&rsquo;t eat research time.</li>
+              <li>Postgres in Supabase with Row Level Security and magic-link sign-in, so one account syncs privately between phone and laptop.</li>
             </ul>
             <p class="card-link">
               <a href="https://github.com/kennycep/LabLog" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
@@ -248,9 +280,9 @@
               <p class="card-subtitle">Next.js &middot; TypeScript &middot; Tailwind CSS &middot; In progress</p>
             </header>
             <ul class="card-list">
-              <li>A research discovery platform that helps students find labs and opportunities through structured interests, location filters, and career stage, treating research access as infrastructure.</li>
-              <li>Includes a research news feed that surfaces world events affecting research funding and policy, not just paper alerts.</li>
-              <li>Phase 1 MVP is live with seeded data across every page; next up is real auth and a database, then live feeds from sources like PubMed and arXiv.</li>
+              <li>Helps students find labs and research opportunities by interest, location, and career stage. Finding a lab shouldn&rsquo;t depend on already knowing someone.</li>
+              <li>Includes a news feed for world events that affect research funding and policy, not just new papers.</li>
+              <li>The first version is live with sample data on every page. Next up: real accounts and a database, then live feeds from sources like PubMed and arXiv.</li>
             </ul>
             <p class="card-link">
               <a href="https://github.com/kennycep/researchradar" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
@@ -261,13 +293,72 @@
       </div>
     </section>
 
+    <!-- The Playbook: how I work, each rule tied to something real -->
+    <section id="playbook" class="section">
+      <div class="container section-inner">
+        <h2>The Playbook</h2>
+        <p class="section-intro">
+          Barney had one. Mine is shorter and has fewer bad ideas. These are the habits I bring to any team.
+        </p>
+        <ol class="playbook">
+          <li>
+            <h3>Talk to people before you build.</h3>
+            <p>Hidden Gems started with interviews about how people find new places, not with a feature list.</p>
+          </li>
+          <li>
+            <h3>Make failures loud.</h3>
+            <p>At Amazon I improved logging so pipeline failures showed up as clear errors instead of silent bad results.</p>
+          </li>
+          <li>
+            <h3>Check the data before you trust it.</h3>
+            <p>In the lab I compare automated gaze coding against human coders before anyone draws conclusions from it.</p>
+          </li>
+          <li>
+            <h3>Build what people will actually use.</h3>
+            <p>My co-op scripts changed because housemates told me what bugged them. LabLog exists because I needed it.</p>
+          </li>
+          <li>
+            <h3>Know who it&rsquo;s for.</h3>
+            <p>ResearchRadar exists because finding a lab at Stanford too often depends on who you already know.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Software / AI / Data -->
+    <section id="software" class="section section-alt">
+      <div class="container section-inner">
+        <h2>Software, AI &amp; Data</h2>
+        <p class="section-intro">
+          Two summers on Amazon&rsquo;s AGI team, working on the systems behind Nova model customization.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <header class="card-header">
+              <h3>Software Engineering Intern</h3>
+              <p class="card-subtitle">Amazon AGI &middot; Summer 2024 &amp; Summer 2025</p>
+            </header>
+            <ul class="card-list">
+              <li>Built and debugged infrastructure for Nova model customization and job-orchestration (job runner) systems used across internal ML workflows.</li>
+              <li>Improved pipeline reliability and logging so failures were diagnosable instead of silent.</li>
+              <li>Worked with engineers and applied scientists across two summers and learned to explain technical trade-offs clearly.</li>
+              <li>Shipped changes in a large, fast-moving codebase that other teams depended on.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="section-note">
+          Outside of internships: <a href="#projects">Hidden Gems, LabLog, and ResearchRadar</a>.
+        </p>
+      </div>
+    </section>
+
     <!-- Research -->
     <section id="research" class="section">
       <div class="container section-inner">
         <h2>Research</h2>
         <p class="section-intro">
-          Cognitive science with real behavioral data: how young children look, learn, and build strategies,
-          and the analysis workflows that make those findings trustworthy.
+          Three years in a developmental psychology lab, studying how young children look and learn, and making
+          sure the analysis holds up.
         </p>
         <div class="cards">
           <article class="card">
@@ -276,10 +367,10 @@
               <p class="card-subtitle">Scaffolding of Cognition Lab, Stanford Psychology (PI: Cameron Ellis) &middot; Nov. 2023 &ndash; Present</p>
             </header>
             <ul class="card-list">
-              <li>Long-running role in developmental cognition research, working on gaze categorization and CounterCuing analysis of how young children&rsquo;s looking behavior reflects developing cognitive strategies.</li>
-              <li>Grew from manual behavioral coding into computational workflows: validating automated eye-tracking output (OWLET) against human-coded 2&times;2 Left/Right categorizations.</li>
-              <li>Debug and adapt analysis scripts across experiment versions, fixing data-alignment issues (FPS mismatches, stimulus-timing offsets) before they corrupt downstream results.</li>
-              <li>Turn messy participant data into validated, analysis-ready outputs that both researchers and code can rely on.</li>
+              <li>Work on gaze categorization and CounterCuing analysis: how young children&rsquo;s looking behavior reflects the strategies they&rsquo;re developing.</li>
+              <li>Started with manual behavioral coding and moved into computational work, validating automated eye-tracking output (OWLET) against human-coded 2&times;2 Left/Right categorizations.</li>
+              <li>Debug and adapt analysis scripts across experiment versions, and fix data-alignment issues (FPS mismatches, stimulus-timing offsets) before they reach the results.</li>
+              <li>Turn messy participant data into checked, analysis-ready outputs.</li>
             </ul>
           </article>
         </div>
@@ -291,11 +382,10 @@
       <div class="container section-inner">
         <h2>Policy &amp; Public Interest</h2>
         <p class="section-intro">
-          The policy side is not an add-on. It is the part that makes the technical work worth doing. I am most
-          interested in AI governance: how models get evaluated, who sets the rules for deployment, and what
-          accountability looks like once a system is in use. That interest is grounded in coursework on AI equity
-          and bioethics, in the history of institutions and inequality, and in the communities I come from and
-          have helped run.
+          I care about the rules around technology as much as the technology. I&rsquo;m most interested in AI
+          governance: how models get evaluated, who decides how they&rsquo;re deployed, and who answers for it
+          when they cause harm. My coursework in AI equity, bioethics, and history shapes how I think about
+          that, and so does growing up in the Bronx.
         </p>
         <div class="cards">
           <article class="card">
@@ -304,9 +394,9 @@
               <p class="card-subtitle">Stanford Political Union</p>
             </header>
             <ul class="card-list">
-              <li>Support operations for Stanford Political Union events, helping with the behind-the-scenes coordination that lets campus political programming run smoothly.</li>
-              <li>The organization hosts large-scale events and has brought in speakers ranging from former U.S. Supreme Court Justice Stephen Breyer to public figures such as Curtis Sliwa.</li>
-              <li>Help maintain a nonpartisan space for structured debate across the ideological spectrum, where disagreement is something to do well rather than avoid.</li>
+              <li>Support operations for Stanford Political Union events, helping with the behind-the-scenes coordination that keeps campus political programming running.</li>
+              <li>The organization hosts large events and has brought in speakers ranging from former U.S. Supreme Court Justice Stephen Breyer to public figures such as Curtis Sliwa.</li>
+              <li>Help keep it a nonpartisan space for structured debate across the political spectrum.</li>
             </ul>
           </article>
 
@@ -317,7 +407,7 @@
             </header>
             <ul class="card-list">
               <li>Coordinate house systems, programming, and conflict resolution for 50+ residents in a self-governing co-op.</li>
-              <li>Build lightweight tools for scheduling and task rotations to keep the house running smoothly.</li>
+              <li>Build small tools for scheduling and task rotations to keep the house running.</li>
               <li>Support residents through everything from day-to-day logistics to harder conversations.</li>
             </ul>
           </article>
@@ -329,53 +419,35 @@
             </header>
             <ul class="card-list">
               <li>Help lead community-building, events, and mentorship within the organization.</li>
-              <li>Balance logistics (budgeting, planning, coordination) with the actual work of making people feel supported.</li>
+              <li>Handle budgeting, planning, and coordination while making sure people actually feel supported.</li>
             </ul>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- Software / AI / Data -->
-    <section id="software" class="section">
-      <div class="container section-inner">
-        <h2>Software, AI &amp; Data</h2>
-        <p class="section-intro">
-          Production infrastructure and full-stack tools. The common thread is systems other people can depend
-          on: traceable, debuggable, and honest about their failure modes.
-        </p>
-        <div class="cards">
-          <article class="card">
-            <header class="card-header">
-              <h3>Software Engineering Intern</h3>
-              <p class="card-subtitle">Amazon AGI &middot; Summer 2024 &amp; Summer 2025</p>
-            </header>
-            <ul class="card-list">
-              <li>Built and debugged infrastructure for Nova model customization and job-orchestration (job runner) systems used across internal ML workflows.</li>
-              <li>Improved pipeline reliability and logging so failures were diagnosable instead of silent, prioritizing traceability over quick patches.</li>
-              <li>Reviewed code and collaborated with engineers and applied scientists across two summers, learning to communicate technical trade-offs clearly.</li>
-              <li>Worked inside a large, fast-moving codebase and shipped changes that other teams&rsquo; infrastructure depended on.</li>
-            </ul>
-          </article>
-        </div>
-        <p class="section-note">
-          Outside of internships: <a href="#projects">LabLog and ResearchRadar</a>, two full-stack apps in active
-          development.
-        </p>
       </div>
     </section>
 
     <!-- Academic Foundation
          To edit course names or add new ones, change the list items
          below. Format: DEPT NUM · Course Title -->
-    <section id="coursework" class="section section-alt">
+    <section id="coursework" class="section">
       <div class="container section-inner">
         <h2>Academic Foundation</h2>
         <p class="section-intro">
-          Coursework grouped by theme rather than department. The history and Madrid coursework is where the
-          policy interest gets its grounding: institutions, inequality, and how societies remember.
+          Coursework grouped by theme. The design courses are where the product interest started; the history
+          and Madrid courses are where the policy interest comes from.
         </p>
         <div class="course-grid">
+
+          <div class="course-group">
+            <h3>Product &amp; Design</h3>
+            <ul>
+              <li>
+                CS 147 &middot; Introduction to Human-Computer Interaction Design
+                <a class="course-link" href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Hidden Gems project &rarr;</a>
+              </li>
+              <li>MED 175B &middot; Biodesign Fundamentals</li>
+            </ul>
+          </div>
 
           <div class="course-group">
             <h3>Computation, AI &amp; Data</h3>
@@ -394,14 +466,14 @@
           </div>
 
           <div class="course-group">
-            <h3>Cognitive Science, Psychology &amp; Health</h3>
+            <h3>Biology, Cognition &amp; Health</h3>
             <ul>
+              <li>CS 279 &middot; Structure &amp; Organization of Biomolecules and Cells</li>
               <li>PSYCH 1 &middot; Introduction to Psychology</li>
               <li>PSYCH 35 &middot; Minds and Machines</li>
               <li>PSYCH 45 &middot; Introduction to Learning and Memory</li>
               <li>PSYCH 195 &middot; Special Laboratory Projects (Scaffolding of Cognition Lab)</li>
               <li>BIOE 220 &middot; Imaging &amp; Image-Based Human Anatomy</li>
-              <li>MED 175B &middot; Biodesign Fundamentals</li>
               <li>HUMBIO 4A &middot; The Human Organism</li>
               <li>HUMBIO 133 &middot; Human Physiology</li>
             </ul>
@@ -439,12 +511,12 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section">
+    <section id="contact" class="section section-alt">
       <div class="container section-inner">
-        <h2>Contact</h2>
+        <h2>Have you met Kenny?</h2>
         <p class="section-intro">
-          I&rsquo;m happy to talk about research, software engineering, AI governance and policy, or anything at the
-          intersection of computation and real-world systems. Email is the fastest way to reach me.
+          I&rsquo;m looking for product management roles, and I&rsquo;m always up for a conversation about
+          research, policy, or software. Email is the fastest way to reach me.
         </p>
         <div class="contact-grid">
           <div>
@@ -496,7 +568,7 @@
       var singles = document.querySelectorAll(
         '.section h2, .section-intro, .projects-subhead, .two-column > div, .contact-grid, .section-note'
       );
-      var groups = document.querySelectorAll('.cards, .course-grid');
+      var groups = document.querySelectorAll('.cards, .course-grid, .playbook');
       singles.forEach(function (el) { el.classList.add('reveal'); });
       groups.forEach(function (el) { el.classList.add('reveal-group'); });
 
