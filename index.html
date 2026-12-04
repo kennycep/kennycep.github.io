@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <title>Kenny Cepeda Ramos | Product, Research &amp; Policy</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Kenny Cepeda Ramos is a Stanford Biomedical Computation student from the Bronx looking for product management roles, with experience at Amazon AGI, in cognitive science research, and in human-centered design." />
-  <meta name="theme-color" content="#1d1a16" />
+  <meta name="description" content="Kenny Cepeda Ramos is a Stanford Biomedical Computation student from the Bronx looking for product management roles." />
+  <meta name="theme-color" content="#faf7f1" />
   <link rel="canonical" href="https://kennycep.github.io/" />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Kenny Cepeda Ramos | Product, Research &amp; Policy" />
-  <meta property="og:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles. Amazon AGI, cognitive science research, and human-centered design." />
-  <meta property="og:image" content="https://kennycep.github.io/assets/img/hero-poster.jpg" />
+  <meta property="og:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles." />
+  <meta property="og:image" content="https://kennycep.github.io/assets/img/headshot.jpg" />
   <meta property="og:url" content="https://kennycep.github.io/" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Kenny Cepeda Ramos" />
-  <meta name="twitter:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles. Amazon AGI, cognitive science research, and human-centered design." />
-  <meta name="twitter:image" content="https://kennycep.github.io/assets/img/hero-poster.jpg" />
+  <meta name="twitter:description" content="Stanford Biomedical Computation student from the Bronx looking for product management roles." />
+  <meta name="twitter:image" content="https://kennycep.github.io/assets/img/headshot.jpg" />
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,7 +29,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header" id="site-header">
+  <header class="site-header">
     <div class="container nav-container">
       <a class="logo" href="#top" aria-label="Kenny Cepeda Ramos, back to top">
         <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
@@ -47,408 +47,243 @@
         <a href="#coursework">Coursework</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a href="#contact" class="btn header-btn">Get in touch</a>
     </div>
     <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main">
-    <!-- Hero: full-screen background video (NYC skyline on the left,
-         Stanford on the right, a vinyl record and book stack in the
-         middle). Hotspots over those elements link into the site. -->
+    <!-- Hero -->
     <section class="hero" id="top">
-      <video
-        class="hero-video"
-        id="hero-video"
-        muted
-        loop
-        playsinline
-        preload="auto"
-        poster="assets/img/hero-poster.jpg"
-        aria-label="Looping background scene: a vinyl record and stack of books on a stone ledge at sunset, with the New York City skyline on the left and Stanford's campus on the right"
-      >
-        <source src="assets/video/hero.mp4" type="video/mp4" />
-      </video>
-      <div class="hero-overlay" aria-hidden="true"></div>
-
-      <!-- Hotspots live in a box that mirrors the video's object-cover
-           geometry, so each zone tracks the on-screen books, record,
-           and skylines at any viewport size. Desktop only. -->
-      <div class="hero-hotspots">
-        <a class="hotspot" href="#policy" style="left: 4%; top: 16%; width: 22%; height: 58%;">
-          <span class="hotspot-pill liquid-glass">Policy &amp; Public Interest</span>
-          <span class="sr-only">New York skyline: go to Policy and Public Interest</span>
-        </a>
-        <a class="hotspot" href="#coursework" style="left: 21%; top: 62%; width: 19%; height: 26%;">
-          <span class="hotspot-pill liquid-glass">Academic Foundation</span>
-          <span class="sr-only">Stack of books: go to Academic Foundation</span>
-        </a>
-        <a class="hotspot" href="#projects" style="left: 41%; top: 42%; width: 27%; height: 47%;">
-          <span class="hotspot-pill liquid-glass">Featured Work</span>
-          <span class="sr-only">Vinyl record: go to Featured Work</span>
-        </a>
-        <a class="hotspot" href="#research" style="left: 74%; top: 24%; width: 23%; height: 58%;">
-          <span class="hotspot-pill liquid-glass">Research</span>
-          <span class="sr-only">Stanford campus: go to Research</span>
-        </a>
-      </div>
-
-      <div class="container hero-content">
-        <p class="hero-badge">Bronx &rarr; Stanford</p>
-        <h1>I figure out what people need, then build it.</h1>
-        <p class="hero-subtext">
-          I&rsquo;m Kenny Cepeda Ramos, a Biomedical Computation student at Stanford looking for product
-          management roles. I&rsquo;ve built infrastructure at Amazon AGI, designed and tested an app with real
-          users in CS 147, and spent three years in a psychology lab studying how kids learn.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn primary-btn">View my work</a>
-          <a href="#about" class="btn ghost-btn">About me</a>
-          <a href="#contact" class="btn ghost-btn">Get in touch</a>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Bronx &rarr; Stanford</p>
+          <h1>I figure out what people need, then build it.</h1>
+          <p class="hero-subtext">
+            I&rsquo;m Kenny Cepeda Ramos, a Stanford Biomedical Computation student looking for product
+            management roles.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View my work</a>
+            <a href="#contact" class="btn secondary-btn">Get in touch</a>
+          </div>
         </div>
+        <img
+          class="hero-photo"
+          src="assets/img/headshot.jpg"
+          width="480"
+          height="480"
+          alt="Kenny Cepeda Ramos standing beside the Burghers of Calais sculptures at Stanford, wearing a Stanford graduation stole over a white shirt"
+        />
       </div>
-
-      <button
-        type="button"
-        class="audio-toggle liquid-glass"
-        id="audio-toggle"
-        aria-pressed="false"
-        aria-label="Play background track"
-      >
-        <span class="audio-icon" aria-hidden="true"></span>
-        <span class="audio-label">Play track</span>
-      </button>
-      <audio id="hero-audio" src="assets/audio/la-cancion.mp3" loop preload="none"></audio>
-
-      <p class="hero-hint liquid-glass" aria-hidden="true">Explore the scene</p>
     </section>
 
-    <!-- Mobile quick links: hotspot equivalents, hidden on desktop -->
-    <nav class="quick-links" aria-label="Section shortcuts">
-      <a href="#projects">Work</a>
-      <a href="#playbook">Playbook</a>
-      <a href="#research">Research</a>
-      <a href="#policy">Policy</a>
-      <a href="#software">Software</a>
-      <a href="#coursework">Coursework</a>
-    </nav>
-
     <!-- About -->
-    <section id="about" class="section">
-      <div class="container section-inner two-column">
-        <div>
+    <section id="about" class="section section-alt">
+      <div class="container two-column">
+        <div class="about-text">
           <h2>The story so far</h2>
           <p>
-            Kids, in the fall of 2022 I showed up at Stanford planning to be a doctor. I grew up in a Dominican
-            family in the Bronx, and pre-med felt like the obvious path. It didn&rsquo;t last. I kept ending up
-            happiest when I was building something or trying to understand why people do what they do, so I
+            Kids, I grew up in a Dominican family in the Bronx and showed up at Stanford in 2022 planning to be a
+            doctor. I kept having more fun building things and figuring out why people do what they do, so I
             switched to Biomedical Computation.
           </p>
           <p>
-            Since then I&rsquo;ve worked on the same two questions from a few angles: what do people actually
-            need, and what happens when a system gets it wrong? At Amazon I built infrastructure that other
-            engineers depended on. In a Stanford psychology lab I&rsquo;ve spent three years making sure our data
-            says what we think it says. In CS 147 my team interviewed people, prototyped, tested, and built an
-            app that won 1st Best Location and 3rd Best Overall at the class showcase.
-          </p>
-          <p>
-            That&rsquo;s why I&rsquo;m pursuing product management. It&rsquo;s the job where user research,
-            engineering trade-offs, and the question of who something is for all land on the same desk. I also
-            care about the policy side of tech, especially AI governance and health, and I&rsquo;d bring that
-            with me.
+            Now I&rsquo;m pursuing product management, where user research, engineering, and deciding who
+            something is for all come together. I also care about tech policy, especially AI governance and
+            health.
           </p>
         </div>
-        <div class="about-highlights">
-          <img
-            class="about-photo"
-            src="assets/img/headshot.jpg"
-            width="480"
-            height="480"
-            alt="Kenny Cepeda Ramos standing beside the Burghers of Calais sculptures at Stanford, wearing a Stanford graduation stole over a white shirt"
-          />
-          <h3>At a glance</h3>
-          <ul>
-            <li><span class="label">From:</span> The Bronx, NYC</li>
-            <li><span class="label">School:</span> Stanford University, B.S. Biomedical Computation</li>
-            <li><span class="label">Product:</span> Hidden Gems, CS 147 (1st Best Location, 3rd Best Overall)</li>
-            <li><span class="label">Industry:</span> Software Engineering Intern, Amazon AGI (2 summers)</li>
-            <li><span class="label">Research:</span> Scaffolding of Cognition Lab (developmental cognition, gaze data)</li>
-            <li><span class="label">Leadership:</span> Resident Assistant &middot; Stanford Political Union Operations Committee &middot; CSA Vice President</li>
-            <li><span class="label">Focus:</span> Product, AI governance &amp; policy, health &amp; cognition</li>
-            <li><span class="label">Status:</span> Open to product management, research &amp; policy roles &middot; open to relocation</li>
-          </ul>
-        </div>
+        <ul class="glance" aria-label="At a glance">
+          <li><span class="label">From</span> The Bronx, NYC</li>
+          <li><span class="label">School</span> Stanford, B.S. Biomedical Computation</li>
+          <li><span class="label">Experience</span> Amazon AGI &middot; Scaffolding of Cognition Lab</li>
+          <li><span class="label">Leadership</span> RA &middot; Stanford Political Union &middot; CSA Vice President</li>
+          <li><span class="label">Open to</span> Product, research &amp; policy roles &middot; relocation</li>
+        </ul>
       </div>
     </section>
 
     <!-- Featured Work -->
-    <section id="projects" class="section section-alt">
+    <section id="projects" class="section">
       <div class="container section-inner">
         <h2>Featured Work</h2>
-        <p class="section-intro">
-          Projects from classes, research, and my own time. Hidden Gems is first because it&rsquo;s the closest
-          thing here to the full product cycle.
-        </p>
 
         <div class="cards">
           <article class="card card-featured">
-            <p class="card-domain">Product &middot; Design &middot; CS 147</p>
-            <header class="card-header">
-              <h3>Hidden Gems</h3>
-              <p class="card-subtitle">React Native (Expo) &middot; TypeScript &middot; Supabase &middot; Team of four &middot; Autumn 2026</p>
-            </header>
-            <p class="card-summary">
-              A map app for finding and sharing small local places, like a hole-in-the-wall bakery or a good sunset
-              bench. The goal was to get people off their phones and actually go.
-            </p>
+            <h3>Hidden Gems</h3>
+            <p class="card-subtitle">CS 147 &middot; React Native &middot; Supabase &middot; Team of four &middot; Autumn 2026</p>
+            <p>A map app for finding and sharing small local spots, meant to get people off their phones and out the door.</p>
             <ul class="card-list">
-              <li>Started with needfinding interviews about how people discover new places, then turned what we heard into POVs and How Might We questions.</li>
-              <li>Tested paper prototypes with users, built a medium-fi Figma prototype, and ran a heuristic evaluation before the high-fi build.</li>
-              <li>I worked as a developer and designer, building the app in React Native with Supabase and location services.</li>
-              <li>Won 1st Best Location, 3rd Best Overall, and 3rd Best Humor at the class showcase.</li>
+              <li>Went from needfinding interviews to paper prototypes, a Figma prototype, usability testing, and a working app. I was a developer and designer.</li>
+              <li>1st Best Location, 3rd Best Overall, and 3rd Best Humor at the class showcase.</li>
             </ul>
             <p class="card-link">
-              <a href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Project site &rarr;</a>
-              <a href="https://youtu.be/UYhWFoYPnow" target="_blank" rel="noopener noreferrer">Concept video &rarr;</a>
-              <a href="https://www.figma.com/proto/2FdmU6Pu5jgcHwr5zHTIui/CS147--A6?node-id=134-3510&amp;p=f&amp;t=11H2auGHnsSVhIyR-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=13%3A11&amp;starting-point-node-id=134%3A3911" target="_blank" rel="noopener noreferrer">Figma prototype &rarr;</a>
+              <a href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Project site</a>
+              <a href="https://youtu.be/UYhWFoYPnow" target="_blank" rel="noopener noreferrer">Concept video</a>
+              <a href="https://www.figma.com/proto/2FdmU6Pu5jgcHwr5zHTIui/CS147--A6?node-id=134-3510&amp;p=f&amp;t=11H2auGHnsSVhIyR-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=13%3A11&amp;starting-point-node-id=134%3A3911" target="_blank" rel="noopener noreferrer">Figma prototype</a>
             </p>
           </article>
 
           <article class="card">
-            <p class="card-domain">Research &middot; Tech</p>
-            <header class="card-header">
-              <h3>Gaze &amp; CounterCuing Analysis Pipeline</h3>
-              <p class="card-subtitle">Python &middot; Eye-tracking &middot; Data validation</p>
-            </header>
+            <h3>Gaze &amp; CounterCuing Pipeline</h3>
+            <p class="card-subtitle">Python &middot; Eye-tracking</p>
             <ul class="card-list">
-              <li>An analysis workflow for gaze and behavioral data from developmental cognition experiments.</li>
-              <li>Found and fixed FPS and movie-length mismatches that were quietly breaking gaze-to-stimulus alignment, and adapted scripts across experiment versions.</li>
-              <li>Built checks comparing automated (OWLET) output against human-coded 2&times;2 Left/Right categorizations, so the lab can trust what the numbers say.</li>
+              <li>Fixed timing mismatches that were quietly breaking gaze-to-stimulus alignment.</li>
+              <li>Built checks comparing automated (OWLET) gaze coding to human coders.</li>
             </ul>
           </article>
 
           <article class="card">
-            <p class="card-domain">Policy &middot; Tech</p>
-            <header class="card-header">
-              <h3>Legal Risk Index</h3>
-              <p class="card-subtitle">SQL &middot; BigQuery &middot; Public data &middot; Course project</p>
-            </header>
+            <h3>Legal Risk Index</h3>
+            <p class="card-subtitle">SQL &middot; BigQuery &middot; Course project</p>
             <ul class="card-list">
-              <li>An exploration of how legal and regulatory risk could be scored from public data. A class project, not a legal product.</li>
-              <li>Queried millions of rows of litigation and financial data across firms and years, aggregating early to keep joins fast.</li>
-              <li>Built and visualized a simple risk signal linking litigation history to firm fundamentals. This is the project that got me interested in public-interest tech.</li>
+              <li>Scored firms&rsquo; legal risk from millions of rows of public litigation and financial data.</li>
+              <li>The class project that got me into public-interest tech.</li>
             </ul>
           </article>
 
           <article class="card">
-            <p class="card-domain">Community &middot; Tech</p>
-            <header class="card-header">
-              <h3>Co-op House Systems &amp; Tools</h3>
-              <p class="card-subtitle">Python &middot; Scripting &middot; Automation</p>
-            </header>
+            <h3>Co-op House Tools</h3>
+            <p class="card-subtitle">Python &middot; Automation</p>
             <ul class="card-list">
-              <li>Scripts that manage chores and rotations for a self-governing co-op of 50+ residents.</li>
-              <li>Changed them based on what housemates found annoying, instead of shipping once and walking away.</li>
-              <li>Small, but people used them, which was the point.</li>
+              <li>Chore and rotation scripts for a 50+ person co-op, revised based on what housemates actually complained about.</li>
             </ul>
           </article>
         </div>
 
-        <h3 class="projects-subhead">Personal Projects</h3>
-        <div class="cards cards-centered">
+        <h3 class="projects-subhead">Personal projects</h3>
+        <div class="cards cards-two">
           <article class="card">
-            <p class="card-domain">Research operations &middot; Tech</p>
-            <header class="card-header">
-              <h3>LabLog</h3>
-              <p class="card-subtitle">Next.js &middot; TypeScript &middot; Supabase &middot; Full-stack</p>
-            </header>
+            <h3>LabLog</h3>
+            <p class="card-subtitle">Next.js &middot; Supabase</p>
             <ul class="card-list">
-              <li>A private lab notebook for logging work sessions, hours, goals, tasks, and blockers. I built it because I needed it for my own lab work.</li>
-              <li>Turns a week of entries into a Slack update or meeting agenda for a PI, so reporting doesn&rsquo;t eat research time.</li>
-              <li>Postgres in Supabase with Row Level Security and magic-link sign-in, so one account syncs privately between phone and laptop.</li>
+              <li>A private lab notebook that turns a week of logged work into a Slack update for my PI.</li>
+              <li>Postgres with Row Level Security and magic-link sign-in.</li>
             </ul>
             <p class="card-link">
-              <a href="https://github.com/kennycep/LabLog" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
-              <a href="https://lab-log-two.vercel.app/" target="_blank" rel="noopener noreferrer">Live &rarr;</a>
+              <a href="https://github.com/kennycep/LabLog" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://lab-log-two.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
             </p>
           </article>
 
           <article class="card">
-            <p class="card-domain">Public-interest tech &middot; Research access</p>
-            <header class="card-header">
-              <h3>ResearchRadar</h3>
-              <p class="card-subtitle">Next.js &middot; TypeScript &middot; Tailwind CSS &middot; In progress</p>
-            </header>
+            <h3>ResearchRadar</h3>
+            <p class="card-subtitle">Next.js &middot; Tailwind &middot; In progress</p>
             <ul class="card-list">
-              <li>Helps students find labs and research opportunities by interest, location, and career stage. Finding a lab shouldn&rsquo;t depend on already knowing someone.</li>
-              <li>Includes a news feed for world events that affect research funding and policy, not just new papers.</li>
-              <li>The first version is live with sample data on every page. Next up: real accounts and a database, then live feeds from sources like PubMed and arXiv.</li>
+              <li>Helps students find labs by interest, location, and career stage, so finding one doesn&rsquo;t depend on who you know.</li>
+              <li>First version live with sample data. Real accounts and live PubMed and arXiv feeds are next.</li>
             </ul>
             <p class="card-link">
-              <a href="https://github.com/kennycep/researchradar" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
-              <a href="https://researchradar-mocha.vercel.app/" target="_blank" rel="noopener noreferrer">Live &rarr;</a>
+              <a href="https://github.com/kennycep/researchradar" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://researchradar-mocha.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- The Playbook: how I work, each rule tied to something real -->
-    <section id="playbook" class="section">
+    <!-- The Playbook -->
+    <section id="playbook" class="section section-alt">
       <div class="container section-inner">
         <h2>The Playbook</h2>
-        <p class="section-intro">
-          Barney had one. Mine is shorter and has fewer bad ideas. These are the habits I bring to any team.
-        </p>
+        <p class="section-intro">Barney had one. Mine is shorter.</p>
         <ol class="playbook">
           <li>
             <h3>Talk to people before you build.</h3>
-            <p>Hidden Gems started with interviews about how people find new places, not with a feature list.</p>
+            <p>Hidden Gems started with interviews, not a feature list.</p>
           </li>
           <li>
             <h3>Make failures loud.</h3>
-            <p>At Amazon I improved logging so pipeline failures showed up as clear errors instead of silent bad results.</p>
+            <p>At Amazon I improved logging so failures showed up as clear errors, not silent bad results.</p>
           </li>
           <li>
             <h3>Check the data before you trust it.</h3>
-            <p>In the lab I compare automated gaze coding against human coders before anyone draws conclusions from it.</p>
+            <p>In the lab I check automated gaze coding against human coders first.</p>
           </li>
           <li>
             <h3>Build what people will actually use.</h3>
-            <p>My co-op scripts changed because housemates told me what bugged them. LabLog exists because I needed it.</p>
-          </li>
-          <li>
-            <h3>Know who it&rsquo;s for.</h3>
-            <p>ResearchRadar exists because finding a lab at Stanford too often depends on who you already know.</p>
+            <p>My co-op scripts changed because housemates told me what bugged them.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- Software / AI / Data -->
-    <section id="software" class="section section-alt">
+    <!-- Software -->
+    <section id="software" class="section">
       <div class="container section-inner">
         <h2>Software, AI &amp; Data</h2>
-        <p class="section-intro">
-          Two summers on Amazon&rsquo;s AGI team, working on the systems behind Nova model customization.
-        </p>
-        <div class="cards">
-          <article class="card">
-            <header class="card-header">
-              <h3>Software Engineering Intern</h3>
-              <p class="card-subtitle">Amazon AGI &middot; Summer 2024 &amp; Summer 2025</p>
-            </header>
-            <ul class="card-list">
-              <li>Built and debugged infrastructure for Nova model customization and job-orchestration (job runner) systems used across internal ML workflows.</li>
-              <li>Improved pipeline reliability and logging so failures were diagnosable instead of silent.</li>
-              <li>Worked with engineers and applied scientists across two summers and learned to explain technical trade-offs clearly.</li>
-              <li>Shipped changes in a large, fast-moving codebase that other teams depended on.</li>
-            </ul>
-          </article>
-        </div>
-        <p class="section-note">
-          Outside of internships: <a href="#projects">Hidden Gems, LabLog, and ResearchRadar</a>.
-        </p>
+        <article class="card">
+          <h3>Software Engineering Intern</h3>
+          <p class="card-subtitle">Amazon AGI &middot; Summers 2024 &amp; 2025</p>
+          <ul class="card-list">
+            <li>Built and debugged infrastructure for Nova model customization and job orchestration.</li>
+            <li>Improved logging and reliability so pipeline failures were easy to diagnose.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <!-- Research -->
-    <section id="research" class="section">
+    <section id="research" class="section section-alt">
       <div class="container section-inner">
         <h2>Research</h2>
-        <p class="section-intro">
-          Three years in a developmental psychology lab, studying how young children look and learn, and making
-          sure the analysis holds up.
-        </p>
-        <div class="cards">
-          <article class="card">
-            <header class="card-header">
-              <h3>Research Assistant</h3>
-              <p class="card-subtitle">Scaffolding of Cognition Lab, Stanford Psychology (PI: Cameron Ellis) &middot; Nov. 2023 &ndash; Present</p>
-            </header>
-            <ul class="card-list">
-              <li>Work on gaze categorization and CounterCuing analysis: how young children&rsquo;s looking behavior reflects the strategies they&rsquo;re developing.</li>
-              <li>Started with manual behavioral coding and moved into computational work, validating automated eye-tracking output (OWLET) against human-coded 2&times;2 Left/Right categorizations.</li>
-              <li>Debug and adapt analysis scripts across experiment versions, and fix data-alignment issues (FPS mismatches, stimulus-timing offsets) before they reach the results.</li>
-              <li>Turn messy participant data into checked, analysis-ready outputs.</li>
-            </ul>
-          </article>
-        </div>
+        <article class="card">
+          <h3>Research Assistant</h3>
+          <p class="card-subtitle">Scaffolding of Cognition Lab, Stanford Psychology (PI: Cameron Ellis) &middot; Nov. 2023 &ndash; Present</p>
+          <ul class="card-list">
+            <li>Study how young children&rsquo;s gaze reflects the strategies they&rsquo;re developing (gaze categorization, CounterCuing).</li>
+            <li>Validate automated eye-tracking (OWLET) against human coding, and debug analysis scripts across experiment versions.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <!-- Policy / Public Interest -->
-    <section id="policy" class="section section-alt">
+    <section id="policy" class="section">
       <div class="container section-inner">
         <h2>Policy &amp; Public Interest</h2>
-        <p class="section-intro">
-          I care about the rules around technology as much as the technology. I&rsquo;m most interested in AI
-          governance: how models get evaluated, who decides how they&rsquo;re deployed, and who answers for it
-          when they cause harm. My coursework in AI equity, bioethics, and history shapes how I think about
-          that, and so does growing up in the Bronx.
-        </p>
+        <p class="section-intro">I care about the rules around tech as much as the tech, especially AI governance and health.</p>
         <div class="cards">
           <article class="card">
-            <header class="card-header">
-              <h3>Operations Committee</h3>
-              <p class="card-subtitle">Stanford Political Union</p>
-            </header>
+            <h3>Operations Committee</h3>
+            <p class="card-subtitle">Stanford Political Union</p>
             <ul class="card-list">
-              <li>Support operations for Stanford Political Union events, helping with the behind-the-scenes coordination that keeps campus political programming running.</li>
-              <li>The organization hosts large events and has brought in speakers ranging from former U.S. Supreme Court Justice Stephen Breyer to public figures such as Curtis Sliwa.</li>
-              <li>Help keep it a nonpartisan space for structured debate across the political spectrum.</li>
+              <li>Support operations for campus political events.</li>
+              <li>The union has hosted speakers from former Supreme Court Justice Stephen Breyer to Curtis Sliwa.</li>
             </ul>
           </article>
-
           <article class="card">
-            <header class="card-header">
-              <h3>Resident Assistant</h3>
-              <p class="card-subtitle">Stanford co-op housing</p>
-            </header>
+            <h3>Resident Assistant</h3>
+            <p class="card-subtitle">Stanford co-op housing</p>
             <ul class="card-list">
-              <li>Coordinate house systems, programming, and conflict resolution for 50+ residents in a self-governing co-op.</li>
-              <li>Build small tools for scheduling and task rotations to keep the house running.</li>
-              <li>Support residents through everything from day-to-day logistics to harder conversations.</li>
+              <li>Run house systems and conflict resolution for 50+ residents.</li>
             </ul>
           </article>
-
           <article class="card">
-            <header class="card-header">
-              <h3>Vice President</h3>
-              <p class="card-subtitle">CSA</p>
-            </header>
+            <h3>Vice President</h3>
+            <p class="card-subtitle">CSA</p>
             <ul class="card-list">
-              <li>Help lead community-building, events, and mentorship within the organization.</li>
-              <li>Handle budgeting, planning, and coordination while making sure people actually feel supported.</li>
+              <li>Lead community events and mentorship.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Academic Foundation
-         To edit course names or add new ones, change the list items
-         below. Format: DEPT NUM · Course Title -->
-    <section id="coursework" class="section">
+    <!-- Coursework
+         To edit course names, change the list items below.
+         Format: DEPT NUM · Course Title -->
+    <section id="coursework" class="section section-alt">
       <div class="container section-inner">
-        <h2>Academic Foundation</h2>
-        <p class="section-intro">
-          Coursework grouped by theme. The design courses are where the product interest started; the history
-          and Madrid courses are where the policy interest comes from.
-        </p>
+        <h2>Coursework</h2>
         <div class="course-grid">
-
           <div class="course-group">
             <h3>Product &amp; Design</h3>
             <ul>
-              <li>
-                CS 147 &middot; Introduction to Human-Computer Interaction Design
-                <a class="course-link" href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Hidden Gems project &rarr;</a>
-              </li>
+              <li>CS 147 &middot; Intro to Human-Computer Interaction Design <a class="course-link" href="https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/HiddenGems/" target="_blank" rel="noopener noreferrer">Hidden Gems</a></li>
               <li>MED 175B &middot; Biodesign Fundamentals</li>
             </ul>
           </div>
-
           <div class="course-group">
             <h3>Computation, AI &amp; Data</h3>
             <ul>
@@ -464,7 +299,6 @@
               <li>MATH 51 &middot; Linear Algebra &amp; Multivariable Calculus</li>
             </ul>
           </div>
-
           <div class="course-group">
             <h3>Biology, Cognition &amp; Health</h3>
             <ul>
@@ -472,52 +306,45 @@
               <li>PSYCH 1 &middot; Introduction to Psychology</li>
               <li>PSYCH 35 &middot; Minds and Machines</li>
               <li>PSYCH 45 &middot; Introduction to Learning and Memory</li>
-              <li>PSYCH 195 &middot; Special Laboratory Projects (Scaffolding of Cognition Lab)</li>
+              <li>PSYCH 195 &middot; Special Laboratory Projects</li>
               <li>BIOE 220 &middot; Imaging &amp; Image-Based Human Anatomy</li>
               <li>HUMBIO 4A &middot; The Human Organism</li>
               <li>HUMBIO 133 &middot; Human Physiology</li>
             </ul>
           </div>
-
           <div class="course-group">
             <h3>Policy, Governance &amp; Ethics</h3>
             <ul>
-              <li>CS 121 &middot; Equity &amp; Governance for Artificial Intelligence</li>
+              <li>CS 121 &middot; Equity &amp; Governance for AI</li>
               <li>BIOE 131 &middot; Ethics in Bioengineering</li>
               <li>POLISCI 140P &middot; Populism &amp; the Erosion of Democracy</li>
               <li>COLLEGE 109 &middot; Rules of War</li>
             </ul>
           </div>
-
           <div class="course-group">
-            <h3>History, Society &amp; Global Context</h3>
+            <h3>History &amp; Society</h3>
             <ul>
               <li>HISTORY 177C &middot; Rebeli&oacute;n: Black Resistance in the Caribbean</li>
-              <li>HISTORY 178 &middot; Film &amp; History of Latin American Revolutions</li>
+              <li>HISTORY 178 &middot; Latin American Revolutions</li>
             </ul>
           </div>
-
           <div class="course-group">
-            <h3>Spain, International &amp; Clinical Context</h3>
+            <h3>Stanford in Madrid</h3>
             <ul>
-              <li>Clinical Internship &middot; Stanford in Madrid</li>
-              <li>Society, Politics &amp; Culture in Europe &middot; Stanford in Madrid</li>
-              <li>Introduction to Spanish Culture &middot; Stanford in Madrid</li>
+              <li>Clinical Internship</li>
+              <li>Society, Politics &amp; Culture in Europe</li>
+              <li>Introduction to Spanish Culture</li>
             </ul>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container section-inner">
         <h2>Have you met Kenny?</h2>
-        <p class="section-intro">
-          I&rsquo;m looking for product management roles, and I&rsquo;m always up for a conversation about
-          research, policy, or software. Email is the fastest way to reach me.
-        </p>
+        <p class="section-intro">I&rsquo;m looking for product management roles. Email is the fastest way to reach me.</p>
         <div class="contact-grid">
           <div>
             <h3>Email</h3>
@@ -565,16 +392,12 @@
     // Scroll-reveal: classes are added here so the page stays fully
     // visible when JavaScript is unavailable.
     (function () {
-      var singles = document.querySelectorAll(
-        '.section h2, .section-intro, .projects-subhead, .two-column > div, .contact-grid, .section-note'
-      );
+      var singles = document.querySelectorAll('.section h2, .section-intro, .projects-subhead, .two-column > *');
       var groups = document.querySelectorAll('.cards, .course-grid, .playbook');
       singles.forEach(function (el) { el.classList.add('reveal'); });
       groups.forEach(function (el) { el.classList.add('reveal-group'); });
 
-      var pending = Array.prototype.slice.call(
-        document.querySelectorAll('.reveal, .reveal-group')
-      );
+      var pending = Array.prototype.slice.call(document.querySelectorAll('.reveal, .reveal-group'));
 
       function show(el) {
         el.classList.add('in-view');
@@ -594,17 +417,14 @@
       }
 
       if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                show(entry.target);
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-        );
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              show(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
         pending.forEach(function (el) { observer.observe(el); });
       }
 
@@ -613,6 +433,5 @@
       sweep();
     })();
   </script>
-  <script src="assets/js/hero.js"></script>
 </body>
 </html>

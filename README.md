@@ -7,12 +7,9 @@ technology and policy.
 ## Structure
 
 ```
-index.html            Single-page site: hero, about, featured work, research, policy, software, foundation, contact
+index.html            Single-page site: hero, about, work, playbook, software, research, policy, coursework, contact
 styles.css             All styles (no build step, no framework)
-assets/img/            Headshot, hero poster frame, and favicon
-assets/video/          Full-screen hero background loop (muted H.264)
-assets/audio/          Optional hero audio track (royalty-free; commercial recordings stay out of this repo)
-assets/js/             hero.js: background video, audio fades, header state
+assets/img/            Headshot and favicon
 ```
 
 I kept this framework-free on purpose. It's a single page, so a build pipeline would be more overhead than the
