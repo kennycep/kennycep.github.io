@@ -56,28 +56,30 @@
     <section class="hero" id="top">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="location">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.75 4.75 0 0 0-4.75 4.75c0 3.4 4.75 8.25 4.75 8.25s4.75-4.85 4.75-8.25A4.75 4.75 0 0 0 8 1.5zm0 6.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5z" fill="currentColor"/></svg>
-            New York, NY &middot; Open to relocation
-          </p>
           <h1>Kenny Cepeda Ramos</h1>
           <p class="hero-subtext">
-            Biomedical Computation at Stanford. I&rsquo;ve built infrastructure at Amazon AGI, designed and tested
-            an app with real users in CS 147, and done cognitive science research since 2023.
+            I studied Biomedical Computation at Stanford, built infrastructure at Amazon AGI, designed and tested an
+            app with real users in CS 147, and have done cognitive science research since 2023.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn primary-btn">View my work</a>
             <a href="#contact" class="btn secondary-btn">Get in touch</a>
           </div>
         </div>
-        <img
-          class="hero-photo"
-          src="assets/img/headshot.jpg"
-          width="480"
-          height="480"
-          alt="Kenny Cepeda Ramos standing beside the Burghers of Calais sculptures at Stanford, wearing a Stanford graduation stole over a white shirt"
-        />
+        <figure class="polaroid">
+          <img
+            src="assets/img/headshot.jpg"
+            width="480"
+            height="480"
+            alt="Kenny Cepeda Ramos standing beside the Burghers of Calais sculptures at Stanford, wearing a Stanford graduation stole over a white shirt"
+          />
+          <figcaption>Stanford, CA</figcaption>
+        </figure>
       </div>
+      <!-- Decorative New York skyline, drawn in line art -->
+      <svg class="skyline" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 120V92h40V70h34v22h22V58h30v34h18V80h26v40M170 120V64h24V40h10V22h4V8h2v14h4v18h10v24h24v56M268 120V76h36v-14h30v58M334 120V88h28V52h40v68M402 120V72h22v-20h26v68M450 120V84h44V60h32v60M526 120V96h20V66h34v54M580 120V54h18V34h28v20h18v66M644 120V80h40v40M684 120V62h30V44h12V30h4v14h12v18h30v58M772 120V90h26V70h38v50M836 120V58h44v62M880 120V82h22V64h32v56M934 120V74h40V50h26v70M1000 120V88h34V66h28v54M1062 120V78h30V56h36v64M1128 120V92h30V72h42v48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+      </svg>
     </section>
 
     <!-- About -->
@@ -86,8 +88,8 @@
         <div class="about-text">
           <h2>About</h2>
           <p>
-            I study Biomedical Computation at Stanford. My work spans software engineering, user research, and data
-            analysis, and the common thread is understanding how people actually use and depend on systems.
+            I studied Biomedical Computation at Stanford. My work has spanned software engineering, user research,
+            and data analysis, and the common thread is understanding how people actually use and depend on systems.
           </p>
           <p>
             I&rsquo;m also interested in tech policy, especially AI governance and health.
@@ -187,7 +189,9 @@
       <div class="container section-inner">
         <h2>The Playbook</h2>
         <p class="section-intro">Barney had one. Mine is shorter.</p>
-        <ol class="playbook">
+        <div class="playbook-book">
+          <p class="playbook-stamp">Property of Kenny. Do not lose.</p>
+          <ol class="playbook">
           <li>
             <h3>Talk to people before you build.</h3>
             <p>Hidden Gems started with interviews, not a feature list.</p>
@@ -205,6 +209,7 @@
             <p>My co-op scripts changed because housemates told me what bugged them.</p>
           </li>
         </ol>
+        </div>
       </div>
     </section>
 
@@ -341,11 +346,23 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section">
+    <section id="contact" class="section pub">
+      <svg class="pub-umbrella" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 4C8.8 4 3 9.4 3 16c1.4-1.6 3.4-2.4 5.4-2.4s3.9.8 5.3 2.4c.6-.7 1.4-1.2 2.3-1.2s1.7.5 2.3 1.2c1.4-1.6 3.3-2.4 5.3-2.4s4 .8 5.4 2.4C29 9.4 23.2 4 16 4z" fill="currentColor" />
+        <path d="M16 15v10a2.5 2.5 0 0 1-5 0M16 2v2.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+      </svg>
       <div class="container section-inner">
         <h2>Have you met Kenny?</h2>
         <p class="section-intro">Email is the fastest way to reach me.</p>
         <div class="contact-grid">
+          <div>
+            <h3>Location</h3>
+            <p class="location">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a4.75 4.75 0 0 0-4.75 4.75c0 3.4 4.75 8.25 4.75 8.25s4.75-4.85 4.75-8.25A4.75 4.75 0 0 0 8 1.5zm0 6.5a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5z" fill="currentColor"/></svg>
+              New York, NY
+            </p>
+            <p>Open to relocation</p>
+          </div>
           <div>
             <h3>Email</h3>
             <p>
