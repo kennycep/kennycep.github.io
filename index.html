@@ -396,14 +396,28 @@
     (function () {
       var bar = document.querySelector('.scroll-progress');
       if (!bar) return;
-      function update() {
-        var max = document.documentElement.scrollHeight - window.innerHeight;
-        var pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-        bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      var max = 0;
+      var ticking = false;
+      function measure() {
+        max = document.documentElement.scrollHeight - window.innerHeight;
       }
-      window.addEventListener('scroll', update, { passive: true });
-      window.addEventListener('resize', update);
-      update();
+      // scaleX instead of width: no layout, and at most one write per frame
+      function draw() {
+        ticking = false;
+        var p = max > 0 ? window.scrollY / max : 0;
+        bar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, p)) + ')';
+      }
+      function onScroll() {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(draw);
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', function () { measure(); onScroll(); });
+      window.addEventListener('load', function () { measure(); onScroll(); });
+      measure();
+      draw();
     })();
 
     // Scroll-reveal: classes are added here so the page stays fully
@@ -422,32 +436,26 @@
         if (i !== -1) pending.splice(i, 1);
       }
 
-      function sweep() {
-        var limit = window.innerHeight - 40;
-        pending.slice().forEach(function (el) {
-          if (el.getBoundingClientRect().top < limit) show(el);
+      if (!('IntersectionObserver' in window)) {
+        pending.slice().forEach(show);
+        return;
+      }
+
+      // Anything already on screen at load shows immediately
+      var limit = window.innerHeight - 40;
+      pending.slice().forEach(function (el) {
+        if (el.getBoundingClientRect().top < limit) show(el);
+      });
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            show(entry.target);
+            observer.unobserve(entry.target);
+          }
         });
-        if (!pending.length) {
-          window.removeEventListener('scroll', sweep);
-          window.removeEventListener('resize', sweep);
-        }
-      }
-
-      if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              show(entry.target);
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-        pending.forEach(function (el) { observer.observe(el); });
-      }
-
-      window.addEventListener('scroll', sweep, { passive: true });
-      window.addEventListener('resize', sweep);
-      sweep();
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      pending.forEach(function (el) { observer.observe(el); });
     })();
   </script>
 </body>

@@ -152,8 +152,10 @@ a:focus-visible {
   left: 0;
   bottom: -1px;
   height: 2px;
-  width: 0;
+  width: 100%;
   background: var(--umbrella);
+  transform: scaleX(0);
+  transform-origin: left;
 }
 
 .nav-container {
@@ -636,17 +638,16 @@ a:focus-visible {
 }
 
 /* ---------- Scroll reveal: a short fade, JS-gated ---------- */
+/* Opacity only: nothing moves under the reader while scrolling */
 .js .reveal,
 .js .reveal-group > * {
   opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
+  transition: opacity 0.4s ease;
 }
 
 .js .reveal.in-view,
 .js .reveal-group.in-view > * {
   opacity: 1;
-  transform: none;
 }
 
 .js .reveal-group.in-view > *:nth-child(2) { transition-delay: 0.05s; }
@@ -774,5 +775,17 @@ a:focus-visible {
     flex-direction: column;
     gap: 0.25rem;
     text-align: center;
+  }
+}
+
+/* Printing or saving as PDF: show everything, regardless of reveal state */
+@media print {
+  .js .reveal,
+  .js .reveal-group > * {
+    opacity: 1;
+  }
+
+  .site-header {
+    position: static;
   }
 }
